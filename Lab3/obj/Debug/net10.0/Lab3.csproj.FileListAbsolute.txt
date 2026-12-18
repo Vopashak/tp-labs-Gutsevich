@@ -1,16 +1,16 @@
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\bin\Debug\net10.0\Lab3.exe
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\bin\Debug\net10.0\Lab3.deps.json
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\bin\Debug\net10.0\Lab3.runtimeconfig.json
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\bin\Debug\net10.0\Lab3.dll
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\bin\Debug\net10.0\Lab3.pdb
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.AssemblyInfoInputs.cache
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.AssemblyInfo.cs
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.csproj.CoreCompileInputs.cache
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.sourcelink.json
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.dll
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\refint\Lab3.dll
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.pdb
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.genruntimeconfig.cache
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\ref\Lab3.dll
-C:\Users\Firuzjon Mirmahmedov\Desktop\5 семестр\Технологии программирования\tp-labs-mirmahmedov\Lab3\obj\Debug\net10.0\Lab3.csproj.Up2Date
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\bin\Debug\net10.0\Lab3.exe
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\bin\Debug\net10.0\Lab3.deps.json
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\bin\Debug\net10.0\Lab3.runtimeconfig.json
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\bin\Debug\net10.0\Lab3.dll
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\bin\Debug\net10.0\Lab3.pdb
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.AssemblyInfoInputs.cache
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.AssemblyInfo.cs
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.csproj.CoreCompileInputs.cache
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.sourcelink.json
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.dll
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\refint\Lab3.dll
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.pdb
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.genruntimeconfig.cache
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\ref\Lab3.dll
+C:\Users\GutsevichKirill\Desktop\5 семестр\Технологии программирования\tp-labs-gutsevich\Lab3\obj\Debug\net10.0\Lab3.csproj.Up2Date
