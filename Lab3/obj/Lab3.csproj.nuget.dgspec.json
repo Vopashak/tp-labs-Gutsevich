@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab3\\Lab3.csproj": {}
+    "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab3\\Lab3.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab3\\Lab3.csproj": {
+    "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab3\\Lab3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab3\\Lab3.csproj",
+        "projectUniqueName": "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab3\\Lab3.csproj",
         "projectName": "Lab3",
-        "projectPath": "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab3\\Lab3.csproj",
-        "packagesPath": "C:\\Users\\Firuzjon Mirmahmedov\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab3\\obj\\",
+        "projectPath": "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab3\\Lab3.csproj",
+        "packagesPath": "C:\\Users\\GutsevichKirill\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab3\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Firuzjon Mirmahmedov\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\GutsevichKirill\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
