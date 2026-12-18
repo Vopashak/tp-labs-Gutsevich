@@ -8,23 +8,23 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Firuzjon Mirmahmedov\\.nuget\\packages\\": {},
+    "C:\\Users\\GutsevichKirill\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab6\\ChatClient\\ChatClient.csproj",
+      "projectUniqueName": "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab6\\ChatClient\\ChatClient.csproj",
       "projectName": "ChatClient",
-      "projectPath": "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab6\\ChatClient\\ChatClient.csproj",
-      "packagesPath": "C:\\Users\\Firuzjon Mirmahmedov\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Firuzjon Mirmahmedov\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-mirmahmedov\\Lab6\\ChatClient\\obj\\",
+      "projectPath": "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab6\\ChatClient\\ChatClient.csproj",
+      "packagesPath": "C:\\Users\\GutsevichKirill\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\GutsevichKirill\\Desktop\\5 семестр\\Технологии программирования\\tp-labs-gutsevich\\Lab6\\ChatClient\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Firuzjon Mirmahmedov\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\GutsevichKirill\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
